@@ -1,16 +1,23 @@
-## Hi there 👋
+# Gustavo Ambrosio da Silva
 
-<!--
-**gustavo-ambrosio-silva/gustavo-ambrosio-silva** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Técnico em Informática (Desenvolvimento de Sistemas) pela ETEC, residente em Franco da Rocha (SP). Atuação pretendida: eletrônica, automação, TI e área industrial.
 
-Here are some ideas to get you started:
+## Tecnologias
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Java e XML (Android Studio)
+- SQLite
+- PHP, HTML, CSS e JavaScript
+- JUnit (testes unitários)
+- Git e GitHub
+- ESP32-C3 (eletrônica embarcada)
+- Pacote Office
+
+## Projetos
+
+- [app-fichas-rpg-android](https://github.com/gustavo-ambrosio-silva/app-fichas-rpg-android): aplicativo Android para fichas de personagem e rolagem de dados do sistema de RPG Karma S13.2, com 109 testes unitários.
+- [app-produtos-usuarios-android](https://github.com/gustavo-ambrosio-silva/app-produtos-usuarios-android): aplicativo Android para cadastro de usuários e produtos, com banco SQLite local e validações de CPF, telefone e CEP.
+- [Wardrobe](https://wardrobe.free.je/): site próprio de guarda-roupa virtual.
+
+## Contato
+
+- [LinkedIn](https://www.linkedin.com/in/gustavo-ambrosio-silva)
