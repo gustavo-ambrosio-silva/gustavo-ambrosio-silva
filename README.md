@@ -1,6 +1,6 @@
 # Gustavo Ambrosio da Silva
 
-Técnico em Informática (Desenvolvimento de Sistemas) pela ETEC, residente em Franco da Rocha (SP). Atuação pretendida: eletrônica, automação, TI e área industrial.
+Técnico em Informática (Desenvolvimento de Sistemas) pela ETEC, residente em Franco da Rocha (SP). Atuação pretendida: TI, eletrônica, automação e produção industrial.
 
 ## Tecnologias
 
